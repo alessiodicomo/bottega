@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "bottega",
+  "description": "Archivio di design per i siti delle attività italiane.",
+  "owner": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "plugins": [
+    {
+      "name": "bottega",
+      "source": "./",
+      "description": "Da una frase al brief di design per il sito di un'attività italiana: settore, stile, palette con contrasti WCAG, caratteri, sezioni, schema.org e obblighi.",
+      "version": "1.0.0",
+      "author": { "name": "Alessio Di Como" },
+      "keywords": ["design", "siti-web", "pmi", "italia", "palette", "tipografia", "seo-locale", "schema-org"],
+      "category": "design",
+      "strict": false
+    }
+  ]
+}

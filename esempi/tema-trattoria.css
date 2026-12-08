@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sfondo: #FBF7F0;
+  --color-superficie: #F3EADB;
+  --color-testo: #2B2118;
+  --color-primario: #B5532E;
+  --color-accento: #5F6E33;
+  --color-su-primario: #FFFFFF;
+  --color-su-accento: #FFFFFF;
+  --color-primario-testo: #B5532E;
+  --color-bordo: #2B21181A;
+  --font-titoli: "Fraunces", serif;
+  --font-testo: "Inter", sans-serif;
+}
+
+/* Contrasti WCAG 2.2
+   ok  14.75:1  (min 4.5:1)  testo su sfondo
+   ok   13.2:1  (min 4.5:1)  testo su superficie
+   ok   4.95:1  (min 4.5:1)  testo sul primario (pulsanti)
+   ok   4.64:1  (min 4.5:1)  primario come link su sfondo
+   ok   5.58:1  (min 4.5:1)  testo sull'accento (etichette, evidenziazioni)
+   ok   5.22:1  (min 3.0:1)  accento su sfondo come icona o bordo
+*/

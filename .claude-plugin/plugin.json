@@ -1,0 +1,10 @@
+{
+  "name": "bottega",
+  "version": "1.0.0",
+  "description": "Archivio di design per i siti delle attività italiane: settori, stili, sezioni, palette e caratteri interrogabili.",
+  "author": { "name": "Alessio Di Como", "url": "https://github.com/alessiodicomo" },
+  "homepage": "https://github.com/alessiodicomo/bottega",
+  "repository": "https://github.com/alessiodicomo/bottega",
+  "license": "MIT",
+  "keywords": ["design", "siti-web", "pmi", "italia"]
+}
